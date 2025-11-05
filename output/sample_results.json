@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "scan_time": "2025-11-05T14:30:15.123456",
+    "target": "127.0.0.1",
+    "total_hosts": 2,
+    "total_vulnerabilities": 4,
+    "scanner_version": "VulnScan Pro v1.0",
+    "scan_type": "Demo Mode"
+  },
+  "hosts": [
+    {
+      "ip": "192.168.1.100",
+      "hostname": "web-server.local",
+      "state": "up",
+      "ports": [
+        {
+          "port": 22,
+          "protocol": "tcp",
+          "state": "open",
+          "service": "ssh",
+          "version": "7.4"
+        },
+        {
+          "port": 80,
+          "protocol": "tcp", 
+          "state": "open",
+          "service": "http",
+          "version": "Apache 2.4.46"
+        }
+      ],
+      "vulnerabilities": [
+        {
+          "cve_id": "CVE-2022-0847",
+          "description": "Dirty Pipe vulnerability in Linux kernel allows local privilege escalation.",
+          "severity": "High",
+          "cvss_score": 7.8,
+          "affected_port": 22,
+          "affected_service": "ssh"
+        }
+      ]
+    },
+    {
+      "ip": "192.168.1.105", 
+      "hostname": "file-server.local",
+      "state": "up",
+      "ports": [
+        {
+          "port": 445,
+          "protocol": "tcp",
+          "state": "open", 
+          "service": "microsoft-ds",
+          "version": "SMBv3.1.1"
+        }
+      ],
+      "vulnerabilities": [
+        {
+          "cve_id": "CVE-2017-0144",
+          "description": "Microsoft Windows SMB Remote Code Execution Vulnerability (EternalBlue).",
+          "severity": "Critical",
+          "cvss_score": 8.1,
+          "affected_port": 445,
+          "affected_service": "microsoft-ds"
+        }
+      ]
+    }
+  ]
+}

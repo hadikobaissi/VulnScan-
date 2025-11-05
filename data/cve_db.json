@@ -1,0 +1,172 @@
+{
+  "CVE-2021-44228": {
+    "description": "Apache Log4j2 Remote Code Execution vulnerability (Log4Shell). Allows remote code execution via JNDI injection.",
+    "severity": "Critical",
+    "cvss_score": 10.0,
+    "affected_services": [
+      {
+        "service": "log4j",
+        "versions": ["2.0", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "2.10", "2.11", "2.12", "2.13", "2.14"]
+      },
+      {
+        "service": "apache",
+        "versions": ["2.4.41", "2.4.46", "2.4.48"]
+      }
+    ],
+    "published_date": "2021-12-09",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-44228"]
+  },
+  "CVE-2022-22947": {
+    "description": "Spring Cloud Gateway Remote Code Execution. Applications using Spring Cloud Gateway are vulnerable to code injection attack.",
+    "severity": "Critical",
+    "cvss_score": 10.0,
+    "affected_services": [
+      {
+        "service": "spring",
+        "versions": ["3.1.0", "3.1.1"]
+      },
+      {
+        "service": "tomcat",
+        "versions": ["8.5", "9.0"]
+      }
+    ],
+    "published_date": "2022-03-01",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-22947"]
+  },
+  "CVE-2022-0847": {
+    "description": "Dirty Pipe vulnerability in Linux kernel allows local privilege escalation.",
+    "severity": "High",
+    "cvss_score": 7.8,
+    "affected_services": [
+      {
+        "service": "linux",
+        "versions": ["5.8", "5.9", "5.10", "5.11", "5.12", "5.13", "5.14", "5.15", "5.16"]
+      },
+      {
+        "service": "ssh",
+        "versions": ["7.4", "8.0", "8.1", "8.2", "8.3"]
+      }
+    ],
+    "published_date": "2022-03-07",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-0847"]
+  },
+  "CVE-2021-34527": {
+    "description": "Windows Print Spooler Remote Code Execution Vulnerability (PrintNightmare).",
+    "severity": "Critical",
+    "cvss_score": 8.8,
+    "affected_services": [
+      {
+        "service": "microsoft-ds",
+        "versions": ["445"]
+      },
+      {
+        "service": "netbios-ssn",
+        "versions": ["139"]
+      }
+    ],
+    "published_date": "2021-07-01",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-34527"]
+  },
+  "CVE-2022-26134": {
+    "description": "Atlassian Confluence Remote Code Execution vulnerability via OGNL injection.",
+    "severity": "Critical",
+    "cvss_score": 9.8,
+    "affected_services": [
+      {
+        "service": "http",
+        "versions": ["1.3.0", "7.4.17", "7.13.18", "7.14.18", "7.15.10", "7.16.10", "7.17.10", "7.18.6"]
+      },
+      {
+        "service": "confluence",
+        "versions": ["7.4", "7.13", "7.14", "7.15", "7.16", "7.17", "7.18"]
+      }
+    ],
+    "published_date": "2022-06-02",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-26134"]
+  },
+  "CVE-2020-1472": {
+    "description": "Windows Netlogon Remote Protocol (MS-NRPC) Elevation of Privilege Vulnerability (Zerologon).",
+    "severity": "Critical",
+    "cvss_score": 10.0,
+    "affected_services": [
+      {
+        "service": "netlogon",
+        "versions": ["1.0"]
+      },
+      {
+        "service": "microsoft-ds",
+        "versions": ["445"]
+      }
+    ],
+    "published_date": "2020-08-17",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-1472"]
+  },
+  "CVE-2019-0708": {
+    "description": "Remote Desktop Services Remote Code Execution Vulnerability (BlueKeep).",
+    "severity": "Critical",
+    "cvss_score": 9.8,
+    "affected_services": [
+      {
+        "service": "ms-wbt-server",
+        "versions": ["3389"]
+      },
+      {
+        "service": "rdp",
+        "versions": ["3389"]
+      }
+    ],
+    "published_date": "2019-05-14",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-0708"]
+  },
+  "CVE-2017-0144": {
+    "description": "Microsoft Windows SMB Remote Code Execution Vulnerability (EternalBlue).",
+    "severity": "Critical",
+    "cvss_score": 8.1,
+    "affected_services": [
+      {
+        "service": "microsoft-ds",
+        "versions": ["445"]
+      },
+      {
+        "service": "netbios-ssn",
+        "versions": ["139"]
+      }
+    ],
+    "published_date": "2017-03-14",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-0144"]
+  },
+  "CVE-2022-30190": {
+    "description": "Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability (Follina).",
+    "severity": "High",
+    "cvss_score": 7.8,
+    "affected_services": [
+      {
+        "service": "http",
+        "versions": ["80", "443", "8080"]
+      },
+      {
+        "service": "microsoft-ds",
+        "versions": ["445"]
+      }
+    ],
+    "published_date": "2022-05-30",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-30190"]
+  },
+  "CVE-2021-26855": {
+    "description": "Microsoft Exchange Server Remote Code Execution Vulnerability (ProxyLogon).",
+    "severity": "Critical",
+    "cvss_score": 9.8,
+    "affected_services": [
+      {
+        "service": "http",
+        "versions": ["80", "443"]
+      },
+      {
+        "service": "smtp",
+        "versions": ["25", "587"]
+      }
+    ],
+    "published_date": "2021-03-02",
+    "references": ["https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-26855"]
+  }
+}
